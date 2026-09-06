@@ -51,7 +51,7 @@ Para contribuir a herramientas, sistemas relacionados con el cliente original o 
 
 ⚡ ActionScript / Adobe Flash
 
-Debido a que Social Wars fue desarrollado utilizando tecnologías de Adobe Flash, los conocimientos de ActionScript son especialmente valiosos para este proyecto.
+Debido a que el cliente original de Dragon City fue desarrollado utilizando tecnologías de Adobe Flash, los conocimientos de ActionScript son especialmente valiosos para este proyecto.
 
 Se recomienda experiencia con:
 
@@ -318,7 +318,7 @@ Una buena documentación es especialmente importante para un proyecto de preserv
 
 🕹️ Preservación
 
-Uno de los objetivos fundamentales de Social Wars Reawakened es preservar el conocimiento y la funcionalidad asociada al juego original.
+Uno de los objetivos fundamentales de Dragon City Reborn es preservar el conocimiento y la funcionalidad asociada al juego original.
 
 Por ello, valoramos especialmente las contribuciones que:
 
@@ -390,6 +390,6 @@ La calidad, el compromiso, la capacidad de aprender y la disposición para colab
 
 ❤️ Gracias por contribuir
 
-Cada contribución ayuda a preservar la historia de Social Wars y a mantener vivo el conocimiento técnico relacionado con el proyecto.
+Cada contribución ayuda a preservar la historia de Dragon City y a mantener vivo el conocimiento técnico relacionado con el proyecto.
 
 Ya sea mediante código, documentación, investigación, pruebas o simplemente ayudando a la comunidad, gracias por formar parte de Dragon City Reborn.

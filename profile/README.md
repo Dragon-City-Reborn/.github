@@ -15,7 +15,7 @@
     <img alt="Discord" src="https://img.shields.io/badge/Discord-Join-7289DA?style=for-the-badge&logo=discord&logoColor=white">
 </a>
     </p>
-    <h4>Este proyecto es una recreación y reconstrucción de <i>Dragon City</i>, su objetivo es reproducir el juego original con la mayor fidelidad posible, proporcionando al mismo tiempo una base sólida para su preservación, modificación y futura evolución por parte de la comunidad.</h4><h5>Ni esta organización ni ninguno de sus proyectos están afiliados, asociados, respaldados ni patrocinados por los desarrolladores, editores, propietarios de derechos o cualquier otra entidad relacionada con el <i>Dragon City</i> original.</h5><h1></h1>
+    <h4>Este proyecto es una recreación y reconstrucción de <i>Dragon City</i>, liderado por vurzk-dev (Markut) su objetivo es reproducir el juego original con la mayor fidelidad posible, proporcionando al mismo tiempo una base sólida para su preservación, modificación y futura evolución por parte de la comunidad.</h4><h5>Ni esta organización ni ninguno de sus proyectos están afiliados, asociados, respaldados ni patrocinados por los desarrolladores, editores, propietarios de derechos o cualquier otra entidad relacionada con el <i>Dragon City</i> original.</h5><h1></h1>
 </div>
 
 # Información 🔍
@@ -26,12 +26,16 @@
 
 Si deseas contribuir al proyecto, consulta la guía [CONTRIBUTING.md](https://github.com/Dragon-City-Reborn/.github/blob/main/CONTRIBUTING.md) antes de comenzar.
 
-# Contribuidores:
+# Contribuidores 👤
 ## Desarrolladores:
 * vurzk-dev (Markut) (Líder actual del proyecto).
 ## Asset Contribuidores:
 * Información no revelada contribuidor.
 
-# Conmemorativos
+# Conmemorativos ⭐
 
 - <a href="https://github.com/vurzk-dev">vurzk-dev (Markut)</a> - Contribuyente conceptual y el gran jefe.
+
+# Source code 🧩
+Puedes encontrar el codigo-fuente aquí:
+[Dragon City Project](https://github.com/vurzk-dev/dragon-city)
